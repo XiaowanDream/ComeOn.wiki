@@ -36,4 +36,5 @@
 |predict_median20|用每一个艺人的后20天的中位数作为预测的结果||
 |artist_mean20|每个艺人后20天的平均数||
 |predict_mean20|用每一个艺人的后20天的平局数作为预测的结果||
-|result1|||
+|result1|0.1arima_0.2rf_0.7median||
+|result2|0.1svr_0.2rf_0.7median||
