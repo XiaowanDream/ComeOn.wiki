@@ -14,6 +14,8 @@
 |artist_ds_plays_tail20|每一个艺人后20天的每天的播放量||
 |artist_median20|每个艺人后20天的中位数||
 |predict_median20|用每一个艺人的后20天的中位数作为预测的结果||
+|result1|0.1bagging_0.1arima_0.1holtwinter_0.7median_shift||
+|result2|||
 
 
 
